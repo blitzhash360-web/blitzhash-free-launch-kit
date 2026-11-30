@@ -16,6 +16,14 @@ Built your app with Lovable, Bolt, Replit, Cursor or v0? The free tiers of Supab
 
 ![Terminal output of the Free Launch Kit filtered to the database category](docs/screenshot.png)
 
+## Using an AI coding agent? Paste this prompt
+
+```text
+Use https://github.com/blitzhash360-web/blitzhash-free-launch-kit to plan the free tiers for this project's stack by following its AGENTS.md completely (every step, not just the install), then run the verification steps and tell me the results.
+```
+
+Works with Cursor, Claude Code, Codex, Copilot, Windsurf and other agents that read [`AGENTS.md`](AGENTS.md), which holds the full step-by-step procedure, a Definition of done and rollback steps.
+
 ## Quick start
 
 ```bash

@@ -1,0 +1,9 @@
+# BlitzHash Free Launch Kit
+
+> Curated, dated list of free tiers for founders building with AI tools (builders, hosting, database, auth, email, storage, monitoring, security, AI APIs, analytics, jobs, extras). Each entry: what you get at $0, what limit hits first, and the official pricing page. 70 entries verified Nov 2026.
+
+An AI agent should follow AGENTS.md: detect the project's stack, query `npx -y github:blitzhash360-web/blitzhash-free-launch-kit <category> --json`, match each need to entries with "hits first" limits, and remind the user to confirm prices on the linked pages.
+
+- [data/kit.json](https://github.com/blitzhash360-web/blitzhash-free-launch-kit/blob/main/data/kit.json): the data
+- [AGENTS.md](https://github.com/blitzhash360-web/blitzhash-free-launch-kit/blob/main/AGENTS.md): procedure
+- [CONTRIBUTING.md](https://github.com/blitzhash360-web/blitzhash-free-launch-kit/blob/main/CONTRIBUTING.md): entry rules
