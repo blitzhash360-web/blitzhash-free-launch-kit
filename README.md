@@ -212,9 +212,9 @@ A free tier gives you infrastructure. It doesn't check what your AI tool built o
 4. **Security review:** database access rules (Supabase RLS), keys exposed in the browser, unsigned payment webhooks, missing rate limits and security headers.
 5. **Scaling:** slow queries and missing indexes, background jobs, caching, and what moves first when traffic grows.
 
-That's the part a senior engineering team does. **BlitzHash offers a free assessment: https://blitzhash.com**
+That's the part a senior engineering team does. **BlitzHash offers a 15-minute launch review: https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-free-launch-kit**
 
-Free tools from BlitzHash that help with some of these steps: [blitzhash-security-review](https://github.com/blitzhash360-web/blitzhash-security-review), [blitzhash-secret-guard](https://github.com/blitzhash360-web/blitzhash-secret-guard), [blitzhash-cloud-cost-cutter](https://github.com/blitzhash360-web/blitzhash-cloud-cost-cutter).
+Free and open-source tools from BlitzHash that help with some of these steps: [blitzhash-security-review](https://github.com/blitzhash360-web/blitzhash-security-review), [blitzhash-secret-guard](https://github.com/blitzhash360-web/blitzhash-secret-guard), [blitzhash-cloud-cost-cutter](https://github.com/blitzhash360-web/blitzhash-cloud-cost-cutter).
 
 ## How entries are verified
 
@@ -238,4 +238,4 @@ PRs are welcome. Each entry needs the official pricing URL and both facts (what'
 
 ---
 
-**Built by BlitzHash: need a senior team to check or scale your AI-built app? Free assessment at https://blitzhash.com**
+Want a person to read your results? 15-minute launch review: [blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-free-launch-kit](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-free-launch-kit)
