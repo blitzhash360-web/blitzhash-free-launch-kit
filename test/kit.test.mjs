@@ -38,7 +38,7 @@ test('README has the required sections and closing line', () => {
   for (const s of ['## Quick start', '## Outgrowing free tiers?', "## Going to production? What free tiers don't cover", '## Credits', 'https://github.com/ripienaar/free-for-dev', 'last verified', 'docs/screenshot.png']) {
     assert.ok(readme.includes(s), `README missing: ${s}`);
   }
-  assert.ok(readme.trimEnd().endsWith('**Built by BlitzHash: need a senior team to check or scale your AI-built app? Free assessment at https://blitzhash.com**'));
+  assert.ok(readme.trimEnd().endsWith('Want a person to read your results? 15-minute launch review: [blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-free-launch-kit](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-free-launch-kit)'));
 });
 
 test('no banned claims or wording anywhere in the repo', () => {
