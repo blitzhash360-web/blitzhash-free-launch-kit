@@ -178,6 +178,7 @@ Scheduled tasks, queues and CI minutes.
 - [Upstash QStash (Free)](https://upstash.com/docs/qstash/overall/getstarted) - **Free:** HTTP message queue and scheduler: 1,000 messages per day. **Hits first:** 1,000 messages per day if every user action triggers a job. ([pricing](https://upstash.com/pricing/qstash))
 - [cron-job.org](https://cron-job.org) - **Free:** Free scheduled HTTP calls, as often as once per minute, with execution history and failure notifications. **Hits first:** Your endpoint must be public and should check a secret, or anyone can trigger it. ([pricing](https://cron-job.org/en/))
 - [GitHub Actions](https://github.com/features/actions) - **Free:** Standard runners in public repositories are free. Private repositories on GitHub Free get $12 of included compute per month (about 2,000 Linux minutes at $0.006 per minute) and 500 MB of artifact storage. **Hits first:** Private-repo minutes once you add tests, previews and scheduled jobs. ([pricing](https://docs.github.com/en/billing/concepts/product-billing/github-actions))
+- [Zipline](https://zipline.fast) - **Free:** Linux runners for GitHub Actions: 12,000 vCPU-minutes per month on any runner size, no card needed. **Hits first:** The vCPU count: a 4 vCPU runner uses 4 vCPU-minutes each minute. When the free minutes run out, jobs wait until you add a card. ([pricing](https://zipline.fast/pricing))
 
 ## Forms, payments & support
 
@@ -188,7 +189,7 @@ The small pieces every launch needs.
 - [Crisp (Free)](https://crisp.chat) - **Free:** Website chat widget and shared inbox with 2 seats. **Hits first:** No AI credits on free, and 2 seats. ([pricing](https://crisp.chat/en/pricing/))
 - [Stripe](https://stripe.com) - **Free:** No setup or monthly fees; standard US card pricing is 2.9% + 30¢ per successful charge. **Hits first:** Not free, pay-per-transaction: model fees into your price before launch. ([pricing](https://stripe.com/us/pricing))
 
-*70 entries in 12 categories. Every limit was checked against the vendor's official pricing or limits page on 2026-11-19 (last verified: Nov 2026).*
+*71 entries in 12 categories. Every limit was checked against the vendor's official pricing or limits page on 2026-11-19 (last verified: Nov 2026).*
 
 <!-- kit:end -->
 
