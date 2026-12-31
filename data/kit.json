@@ -224,6 +224,9 @@
     { "category": "jobs", "name": "GitHub Actions", "url": "https://github.com/features/actions", "pricing": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
       "free": "Standard runners in public repositories are free. Private repositories on GitHub Free get $12 of included compute per month (about 2,000 Linux minutes at $0.006 per minute) and 500 MB of artifact storage.",
       "hitsFirst": "Private-repo minutes once you add tests, previews and scheduled jobs." },
+    { "category": "jobs", "name": "Zipline", "url": "https://zipline.fast", "pricing": "https://zipline.fast/pricing",
+      "free": "Linux runners for GitHub Actions: 12,000 vCPU-minutes per month on any runner size, no card needed.",
+      "hitsFirst": "The vCPU count: a 4 vCPU runner uses 4 vCPU-minutes each minute. When the free minutes run out, jobs wait until you add a card." },
 
     { "category": "extras", "name": "Tally", "url": "https://tally.so", "pricing": "https://tally.so/pricing",
       "free": "Forms and submissions with no fixed cap (fair-usage guidelines apply), payments, file uploads, webhooks and integrations.",
